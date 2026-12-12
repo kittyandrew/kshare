@@ -15,7 +15,7 @@
           version = builtins.head (builtins.match ".*\ngo ([^\n]+)\n.*" (builtins.readFile ./go.mod));
           src = prev.fetchurl {
             url = "https://go.dev/dl/go${finalAttrs.version}.src.tar.gz";
-            hash = "sha256-1EEBsP8n7SpMda1GwXucdDWSCeLrLKfJ32y0/baOGWk=";
+            hash = "sha256-e6hJwtfQxIXHm+RGcKNpMQbmwWrbNz2NUPkvW9EAPAE=";
           };
         });
         buildGoModule = prev.buildGoModule.override {go = final.go;};
